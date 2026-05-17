@@ -1,0 +1,82 @@
+.favorites-page { padding: var(--space-lg) 0 var(--space-xl); }
+
+.favorites-page__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+.favorites-page__title {
+  font: var(--font-headline-lg);
+  font-family: var(--font-family);
+  letter-spacing: -0.01em;
+  color: var(--color-on-surface);
+}
+.favorites-page__sub {
+  font: var(--font-body-md);
+  font-family: var(--font-family);
+  color: var(--color-on-surface-variant);
+  margin-top: 6px;
+}
+.favorites-count {
+  background: var(--color-primary-container);
+  color: var(--color-on-primary);
+  font: var(--font-label-lg);
+  font-family: var(--font-family);
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  align-self: center;
+}
+
+/* Empty state */
+.favorites-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-md);
+  padding: var(--space-xl) var(--space-md);
+  background: var(--color-surface-container-low);
+  border-radius: var(--radius-2xl);
+  min-height: 420px;
+}
+.favorites-empty__icon { font-size: 72px; line-height: 1; }
+.favorites-empty h2 {
+  font: var(--font-headline-md);
+  font-family: var(--font-family);
+  color: var(--color-on-surface);
+}
+.favorites-empty p {
+  font: var(--font-body-md);
+  font-family: var(--font-family);
+  color: var(--color-on-surface-variant);
+  max-width: 360px;
+}
+.favorites-empty__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-primary-container);
+  color: var(--color-on-primary);
+  font: var(--font-label-lg);
+  font-family: var(--font-family);
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  margin-top: var(--space-sm);
+  transition: all 0.2s ease;
+  font-weight: 700;
+}
+.favorites-empty__cta:hover {
+  background: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 122, 0, 0.3);
+}
+.favorites-empty__cta .material-icons { font-size: 20px; }
+
+@media (max-width: 768px) {
+  .favorites-page { padding-bottom: calc(var(--bottom-nav-height) + var(--space-lg)); }
+}
